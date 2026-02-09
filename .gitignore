@@ -1,0 +1,15 @@
+# Environment and secrets
+.env
+.env.*
+
+# Editor/IDE
+.DS_Store
+.claude/
+
+# Config files with potential secrets
+.mcp.json
+
+# Misc
+*.log
+python
+week2-claude-transcript.txt
